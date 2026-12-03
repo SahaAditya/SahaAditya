@@ -48,7 +48,7 @@ I turn operational and financial data into decisions. In fintech that meant merc
   <img src="https://streak-stats.demolab.com/?user=SahaAditya&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=E6EDF3&currStreakLabel=9198A1&sideLabels=9198A1&dates=9198A1&border_radius=10&cache_seconds=86400" alt="Current streak and total contributions" width="100%" />
 </p>
 <p align="center">
-  <img src="./assets/languages.svg" alt="Main languages: Python Power-BI SQL" width="100%" />
+  <img src="./assets/languages.svg" alt="Main languages: Python, Power BI and SQL. Also Java, JavaScript, HTML and CSS" width="100%" />
 </p>
 <p align="center">
   <img src="./assets/contrib.svg" alt="Contribution activity" width="100%" />

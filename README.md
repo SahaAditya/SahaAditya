@@ -57,7 +57,7 @@ I turn operational and financial data into decisions. In fintech that meant merc
 ## Languages & tools
 
 <p align="center">
-  <img src="./assets/tools.svg" alt="Data and BI: Power BI, SQL, Python. Languages: Python, Java. Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express.js. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite. DevOps and Cloud: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins. Tools: Git, VS Code." width="100%" />
+  <img src="./assets/tools.svg" alt="Data and BI: Power BI, SQL, Python. Languages: Python, Java. Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express.js. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite. DevOps and Cloud: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins. Tools: Git, VS Code, Excel." width="100%" />
 </p>
 
 ## Connect with me

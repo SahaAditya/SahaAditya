@@ -51,7 +51,7 @@ I turn operational and financial data into decisions. In fintech that meant merc
   <img src="./assets/languages.svg" alt="Main languages: Python and Java" width="100%" />
 </p>
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/SahaAditya" alt="Contribution activity" width="100%" />
+  <img src="./assets/contrib.svg" alt="Contribution activity" width="100%" />
 </p>
 
 ## Languages & tools

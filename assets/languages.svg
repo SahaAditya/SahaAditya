@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Main languages: Python, Power BI and SQL. Also Java, Docker and Excel">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Main languages: Python, Power BI and SQL. Also Java and Docker">
 <rect x="0.5" y="0.5" width="879" height="95" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="36" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9198a1">Main languages</text>
 <text x="24" y="70" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e6edf3">Python · Power BI · SQL</text>
-<text x="856" y="70" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9198a1">Also: Java · Docker · Excel</text>
+<text x="856" y="70" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#9198a1">Java · Docker</text>
 </svg>

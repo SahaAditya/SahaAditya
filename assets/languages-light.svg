@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Main languages: Python and Java">
+<rect x="0.5" y="0.5" width="879" height="95" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#59636e">Main languages</text>
+<text x="24" y="70" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#1f2328">Python · Java</text>
+<text x="856" y="70" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#59636e">Data &amp; BI with Power BI and SQL</text>
+</svg>

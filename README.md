@@ -45,35 +45,19 @@ I turn operational and financial data into decisions. In fintech that meant merc
 ## GitHub stats
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SahaAditya&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=E6EDF3&currStreakLabel=9198A1&sideLabels=9198A1&dates=9198A1&border_radius=10&cache_seconds=86400" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=SahaAditya&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=0969DA&sideNums=1F2328&currStreakLabel=59636E&sideLabels=59636E&dates=59636E&border_radius=10&cache_seconds=86400" />
-    <img src="https://streak-stats.demolab.com/?user=SahaAditya&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=E6EDF3&currStreakLabel=9198A1&sideLabels=9198A1&dates=9198A1&border_radius=10&cache_seconds=86400" alt="Current streak and total contributions" width="100%" />
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=SahaAditya&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=E6EDF3&currStreakLabel=9198A1&sideLabels=9198A1&dates=9198A1&border_radius=10&cache_seconds=86400" alt="Current streak and total contributions" width="100%" />
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-    <img src="./assets/languages.svg" alt="Main languages: Python and Java" width="100%" />
-  </picture>
+  <img src="./assets/languages.svg" alt="Main languages: Python and Java" width="100%" />
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg" />
-    <img src="./assets/contrib.svg" alt="Contribution activity" width="100%" />
-  </picture>
+  <img src="./assets/contrib.svg" alt="Contribution activity" width="100%" />
 </p>
 
 ## Languages & tools
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tools.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tools-light.svg" />
-    <img src="./assets/tools.svg" alt="Data and BI: Power BI, SQL, Python. Languages: Python, Java. Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express.js. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite. DevOps and Cloud: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins. Tools: Git, VS Code." width="100%" />
-  </picture>
+  <img src="./assets/tools.svg" alt="Data and BI: Power BI, SQL, Python. Languages: Python, Java. Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express.js. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite. DevOps and Cloud: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins. Tools: Git, VS Code." width="100%" />
 </p>
 
 ## Connect with me
